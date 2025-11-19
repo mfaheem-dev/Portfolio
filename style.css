@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+::-webkit-scrollbar{
+    width: 4px;
+    height: 30px;
+    background-color: transparent;
+}
+::-webkit-scrollbar-thumb{
+    width: 2px;
+    background-color: aqua;
+}
+
+
+body{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+*{
+margin: 0;
+padding: 0;
+}
+
+.rocket{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    animation: rocki 0.3s linear infinite alternate;
+}
+
+@keyframes rocki{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(-20%);
+    }
+}
+
+.navbar{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.manu-items{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+}
+.manu-items a{
+    color: #f5f9f9;
+    text-decoration: none;
+}
+.navbar h2{
+
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+color: rgb(104, 235, 191);
+
+}
+.Name h2{
+    font-size: 3rem;
+}
+.Resume h2{
+    font-size: 3rem;
+}
+.About h3{
+color: rgb(104, 235, 191);
+font-size: 22px;
+}
+.About h4{
+    color: rgb(104, 235, 191);
+    font-size: 18px;
+    font-family: arial;
+    font-weight: 100;
+
+}
+.About h1{
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    padding: 0.5rem;
+}
+.About p{
+    font-size: 15px;
+    font-weight: 100;
+    font-family: sans-serif;
+    padding: 0.5rem;
+
+}
+.main-div{
+    margin: 8rem;
+   justify-content: center;
+   text-align:center ;
+   font-family: Georgia, 'Times New Roman', Times, serif ;
+   padding: 0.5rem;
+   background-color: none;
+}
+.Icon{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    color: rgb(118, 177, 158);
+    padding: 0.5rem;
+    
+}
+.list{
+    display: none;
+}
+
+.line-section{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.line-section .line{
+        height: 0px;
+        width: 15%;
+        border: 3px solid rgb(167, 154, 154);
+        border-radius: 20px;
+}
+
+.line-section h3{
+            margin: 0 0.5rem;
+            font-size: larger;
+            border-radius:5px ;
+            font-family: sans-serif;
+            font-weight: 300;
+            background-color: transparent;
+            padding: 0.1rem 0.6rem;
+        
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.container .text{
+    height: 60%;
+    width: 60%;
+}
+.container .image{
+    width: 250px;
+    height: 250px;
+    border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+    background: radial-gradient(circle at 30% 30%, #f5f9f9 30%, rgb(151, 140, 140) 100%);
+    position: relative;
+}
+.container .image img{
+   width: 100%;
+   height: 100%;
+   border-radius:15% 55% 62% 28% / 64% 33% 67% 36% ;
+}
+
+.blob{
+    width: 101%;
+    height: 101%;
+    background-color: rgba(21, 220, 193, 0.5);
+    position: absolute;
+    top: -3%;
+    left: -2%;
+    z-index: -1;
+    border: 1px solid rgb(26, 224, 224);
+    border-radius: 15% 55% 62% 28% / 64% 33% 67% 36%;
+    transform: rotate(180deg);
+    animation: blob 4s linear infinite;
+}
+@keyframes blob {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+
+    
+}
+
+
+.text p{
+    font-family: sans-serif;
+}
+
+.lang-section{
+    display: flex;
+    align-items: center;
+    margin: 1rem 1rem;
+    padding: 2rem 2rem;
+}
+
+.lang-section .lang-line{
+        height: 0px;
+        width: 15%;
+        border: 3px solid rgb(167, 154, 154);
+        border-radius: 20px;
+}
+
+.lang-section h3{
+    margin: 0 0.5rem;
+    font-size: larger;
+    border-radius:5px ;
+    font-family: sans-serif;
+    font-weight: 300;
+    background-color: transparent;
+    padding: 0.1rem 0.6rem;
+        
+}
+
+.lang{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+   
+}
+.lang-main{
+    display: flex;
+    align-items: center;
+    padding: 0 0.5rem;
+    gap: 2rem;
+    background-color: #211d1dc5;
+    border-radius: 5px;
+    width: 30%;
+    margin: auto;
+    height: 3.5rem; 
+}
+
+.contact-section{
+    display: flex;
+    align-items: center;
+    padding: 3rem 3rem;
+}
+
+.contact-section .contact-line{
+        height: 0px;
+        width: 15%;
+        border: 3px solid rgb(167, 154, 154);
+        border-radius: 20px;
+}
+
+.contact-section h3{
+            margin: 0 0.5rem;
+            font-size: larger;
+            border-radius:5px ;
+            font-family: sans-serif;
+            font-weight: 300;
+            background-color: transparent;
+            padding: 0.1rem 0.6rem;
+        
+}
+
+.box{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: auto;
+}
+
+.box input{
+    border: 1px solid rgb(36, 31, 31);
+    border-radius: 0.5rem;
+    padding: 0 1rem;
+    margin: auto;
+    color: #f5f9f9;
+    width: 60%;
+    background-color: transparent;
+    height: 2rem;
+}
+input:focus ,textarea:focus{
+   box-shadow: rgba(26, 224, 224, 0.25) 0px 6px 12px -2px, rgba(26, 224, 224, 0.3) 0px 3px 7px -3px;
+}
+.box textarea{
+    border: 1px solid rgb(36, 31, 31);
+    border-radius: 0.5rem;
+    height: 10rem;
+    padding: 0.5rem 1rem;
+    margin: auto;
+    color: #f5f9f9;
+    width: 60%;
+    background-color: transparent;
+    
+}
+.box button{
+    border: 1px solid rgb(36, 31, 31);
+    border-radius: 0.5rem;
+    padding: 0 1rem;
+    margin: auto;
+    color: #f5f9f9;
+    width: 63.2%;
+    background-color: transparent;
+    height: 2rem;
+    background-color: cyan;
+    color: black;
+
+}
+@media (max-width:1000px){
+    .lang-main{
+        width: 40%;
+    }
+    .rocket{
+        width: 6%;
+    }
+}
+
+@media (max-width:745px){
+    .Name h2{
+        font-size: 2.1rem;
+    }
+    .Resume h2{
+        font-size: 2.1rem;
+    }
+    .rocket{
+        width:2rem;
+    }
+}
+@media (max-width:650px){
+    .lang-main{
+
+        width: 42%;
+        display: flex;
+        align-items: center;
+        margin: auto;
+    }
+    .rocket{
+        width: 2rem;
+    }
+}
+
+@media (max-width:600px){
+    .manu-items{
+        display: none;
+    }
+.list{
+    display: block;
+}
+.About h1{
+    font-size: 30px ;
+
+}
+.About p{
+    font-size: 12px ;
+   
+}
+.About h4{
+    font-size: 2rem;
+}
+.Name h2{
+    font-size: 1.5rem;
+}
+.Resume h2{
+    font-size: 1.5rem;
+}
+.text{
+    text-align: justify;
+}
+.rocket{
+    width: 3rem;
+}
+
+
+}
+
+@media (max-width:550px){
+    .container{
+            display: flex;
+            flex-direction: column;
+    }
+     .lang{
+        width: 80%;
+    }
+    .lang-main{
+        width: 80%;
+
+    }
+   
+}
+
+@media (max-width:500px){
+    .About p{
+        text-align: justify;
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .lang{
+        width: 80%;
+    }
+    .lang-main{
+        width: 80%;
+    }
+    .rocket{
+        width: 10%;
+    }
+}
+
+@media (max-width:450px) {
+    .lang-section h3{
+        font-size: 100%;
+        
+    }
+    .rocket{
+        width: 2rem;
+    }
+    
+}
